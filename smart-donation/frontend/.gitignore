@@ -27,3 +27,7 @@ dist-ssr
 !.env.example
 yolo26n-seg.pt
 yolo26s-sem.pt
+.env
+.env.*
+**/.env
+**/.env.*
