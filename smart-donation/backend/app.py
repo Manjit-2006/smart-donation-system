@@ -12,10 +12,23 @@ import random
 
 
 app = Flask(__name__)
+
 app.secret_key = "donate_vision_secret_key_2026"
 
-# Allow the Vite dev server (port 5173) to send cookies / credentials
-CORS(app, supports_credentials=True, origins=["http://localhost:5173", "http://127.0.0.1:5173"])
+app.config.update(
+    SESSION_COOKIE_SAMESITE="None",
+    SESSION_COOKIE_SECURE=True
+)
+
+CORS(
+    app,
+    supports_credentials=True,
+    origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "https://smart-donation-system.onrender.com"
+    ]
+)
 
 DB_PATH = os.path.join(os.path.dirname(__file__), "..", "db", "database.db")
 
