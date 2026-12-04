@@ -1,0 +1,278 @@
+[
+  {
+    "image": "1-7712587040bm01-sonata-couple-original-imagemnswghmhuat.webp",
+    "image_width": 612,
+    "image_height": 569,
+    "quantity": 2,
+    "objects": [
+      {
+        "name": "watch",
+        "quantity": 2
+      }
+    ],
+    "detections": [
+      {
+        "name": "watch",
+        "box": [
+          0.31,
+          0.28,
+          340.58,
+          568.15
+        ]
+      },
+      {
+        "name": "watch",
+        "box": [
+          387.09,
+          39.55,
+          611.08,
+          568.15
+        ]
+      }
+    ],
+    "annotated_image": "1-7712587040bm01-sonata-couple-original-imagemnswghmhuat_detected.jpg"
+  },
+  {
+    "image": "1.jpg",
+    "image_width": 1500,
+    "image_height": 1300,
+    "quantity": 2,
+    "objects": [
+      {
+        "name": "chair",
+        "quantity": 2
+      }
+    ],
+    "detections": [
+      {
+        "name": "chair",
+        "box": [
+          108.75,
+          200.85,
+          782.25,
+          1247.35
+        ]
+      },
+      {
+        "name": "chair",
+        "box": [
+          852.75,
+          211.25,
+          1397.25,
+          1234.35
+        ]
+      }
+    ],
+    "annotated_image": "1_detected.jpg"
+  },
+  {
+    "image": "1209397.jpg",
+    "image_width": 1680,
+    "image_height": 1050,
+    "quantity": 4,
+    "objects": [
+      {
+        "name": "book",
+        "quantity": 4
+      }
+    ],
+    "detections": [
+      {
+        "name": "book",
+        "box": [
+          284.76,
+          630.52,
+          1615.32,
+          1007.47
+        ]
+      },
+      {
+        "name": "book",
+        "box": [
+          477.96,
+          65.62,
+          1558.2,
+          440.47
+        ]
+      },
+      {
+        "name": "book",
+        "box": [
+          318.36,
+          296.62,
+          1517.88,
+          592.72
+        ]
+      },
+      {
+        "name": "book",
+        "box": [
+          355.32,
+          463.57,
+          1499.4,
+          771.22
+        ]
+      }
+    ],
+    "annotated_image": "1209397_detected.jpg"
+  },
+  {
+    "image": "80b2ffe9d6f373d2cec371ce57c75a80.jpg",
+    "image_width": 2048,
+    "image_height": 1536,
+    "quantity": 5,
+    "objects": [
+      {
+        "name": "backpack",
+        "quantity": 5
+      }
+    ],
+    "detections": [
+      {
+        "name": "backpack",
+        "box": [
+          594.94,
+          194.3,
+          1455.1,
+          1320.19
+        ]
+      },
+      {
+        "name": "backpack",
+        "box": [
+          1465.34,
+          715.01,
+          1977.34,
+          1481.47
+        ]
+      },
+      {
+        "name": "backpack",
+        "box": [
+          80.9,
+          39.17,
+          549.89,
+          781.06
+        ]
+      },
+      {
+        "name": "backpack",
+        "box": [
+          82.94,
+          805.63,
+          517.12,
+          1481.47
+        ]
+      },
+      {
+        "name": "backpack",
+        "box": [
+          1526.78,
+          83.71,
+          1913.86,
+          665.86
+        ]
+      }
+    ],
+    "annotated_image": "80b2ffe9d6f373d2cec371ce57c75a80_detected.jpg"
+  },
+  {
+    "image": "Best-Android-camera-phones-2025.jpg",
+    "image_width": 1920,
+    "image_height": 1080,
+    "quantity": 4,
+    "objects": [
+      {
+        "name": "mobile phone",
+        "quantity": 4
+      }
+    ],
+    "detections": [
+      {
+        "name": "mobile phone",
+        "box": [
+          936.0,
+          133.38,
+          1823.04,
+          1078.38
+        ]
+      },
+      {
+        "name": "mobile phone",
+        "box": [
+          469.44,
+          108.54,
+          1356.48,
+          1078.38
+        ]
+      },
+      {
+        "name": "mobile phone",
+        "box": [
+          93.12,
+          156.06,
+          655.68,
+          1078.38
+        ]
+      },
+      {
+        "name": "mobile phone",
+        "box": [
+          851.52,
+          109.62,
+          1356.48,
+          1054.62
+        ]
+      }
+    ],
+    "annotated_image": "Best-Android-camera-phones-2025_detected.jpg"
+  },
+  {
+    "image": "blue-umbrella-with-water-drops-close-up-in-the-rain-with-beautiful-bokeh-light-photo.jpg",
+    "image_width": 2979,
+    "image_height": 1960,
+    "quantity": 1,
+    "objects": [
+      {
+        "name": "umbrella",
+        "quantity": 1
+      }
+    ],
+    "detections": [
+      {
+        "name": "umbrella",
+        "box": [
+          478.13,
+          30.38,
+          2974.53,
+          1600.34
+        ]
+      }
+    ],
+    "annotated_image": "blue-umbrella-with-water-drops-close-up-in-the-rain-with-beautiful-bokeh-light-photo_detected.jpg"
+  },
+  {
+    "image": "OIP (1).jpg",
+    "image_width": 405,
+    "image_height": 220,
+    "quantity": 1,
+    "objects": [
+      {
+        "name": "mechanical fan",
+        "quantity": 1
+      }
+    ],
+    "detections": [
+      {
+        "name": "mechanical fan",
+        "box": [
+          35.03,
+          5.61,
+          369.56,
+          213.95
+        ]
+      }
+    ],
+    "annotated_image": "OIP (1)_detected.jpg"
+  }
+]

@@ -1,0 +1,153 @@
+[
+    {
+        "success": true,
+        "image": "1-7712587040bm01-sonata-couple-original-imagemnswghmhuat.webp",
+        "detection_status": "no_allowed_objects_detected",
+        "total_objects": 0,
+        "objects": [],
+        "debug_predictions": [
+            {
+                "object_name": "clock",
+                "confidence": 70.15
+            },
+            {
+                "object_name": "clock",
+                "confidence": 41.64
+            }
+        ]
+    },
+    {
+        "success": true,
+        "image": "1.jpg",
+        "detection_status": "objects_detected",
+        "total_objects": 2,
+        "objects": [
+            {
+                "object_name": "chair",
+                "quantity": 2,
+                "confidence": 88.86
+            }
+        ],
+        "debug_predictions": [
+            {
+                "object_name": "chair",
+                "confidence": 91.09
+            },
+            {
+                "object_name": "chair",
+                "confidence": 86.63
+            }
+        ]
+    },
+    {
+        "success": true,
+        "image": "1209397.jpg",
+        "detection_status": "objects_detected",
+        "total_objects": 2,
+        "objects": [
+            {
+                "object_name": "book",
+                "quantity": 2,
+                "confidence": 49.29
+            }
+        ],
+        "debug_predictions": [
+            {
+                "object_name": "book",
+                "confidence": 52.91
+            },
+            {
+                "object_name": "book",
+                "confidence": 45.66
+            }
+        ]
+    },
+    {
+        "success": true,
+        "image": "80b2ffe9d6f373d2cec371ce57c75a80.jpg",
+        "detection_status": "objects_detected",
+        "total_objects": 2,
+        "objects": [
+            {
+                "object_name": "suitcase",
+                "quantity": 2,
+                "confidence": 64.43
+            }
+        ],
+        "debug_predictions": [
+            {
+                "object_name": "suitcase",
+                "confidence": 67.2
+            },
+            {
+                "object_name": "suitcase",
+                "confidence": 61.66
+            }
+        ]
+    },
+    {
+        "success": true,
+        "image": "Best-Android-camera-phones-2025.jpg",
+        "detection_status": "objects_detected",
+        "total_objects": 1,
+        "objects": [
+            {
+                "object_name": "cell phone",
+                "quantity": 1,
+                "confidence": 49.76
+            }
+        ],
+        "debug_predictions": [
+            {
+                "object_name": "cell phone",
+                "confidence": 49.76
+            }
+        ]
+    },
+    {
+        "success": true,
+        "image": "OIP (1).jpg",
+        "detection_status": "objects_detected",
+        "total_objects": 2,
+        "objects": [
+            {
+                "object_name": "scissors",
+                "quantity": 2,
+                "confidence": 68.32
+            }
+        ],
+        "debug_predictions": [
+            {
+                "object_name": "scissors",
+                "confidence": 82.95
+            },
+            {
+                "object_name": "scissors",
+                "confidence": 53.69
+            }
+        ]
+    },
+    {
+        "success": true,
+        "image": "blue-umbrella-with-water-drops-close-up-in-the-rain-with-beautiful-bokeh-light-photo.jpg",
+        "detection_status": "objects_detected",
+        "total_objects": 2,
+        "objects": [
+            {
+                "object_name": "umbrella",
+                "quantity": 2,
+                "confidence": 55.96
+            }
+        ],
+        "debug_predictions": [
+            {
+                "object_name": "umbrella",
+                "confidence": 58.33
+            },
+            {
+                "object_name": "umbrella",
+                "confidence": 53.59
+            }
+        ]
+    }
+]

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMART DONATION PLATFORM</title>
+  <meta name="description" content="Donate Vision connects donors with verified NGOs through AI matching and transparent impact tracking." />
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('dv-theme') || 'dark';
+        var root = document.documentElement;
+        root.setAttribute('data-theme', theme);
+        if (theme === 'light') root.classList.add('light');
+        else root.classList.remove('light');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

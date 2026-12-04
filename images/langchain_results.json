@@ -1,0 +1,49 @@
+[
+    {
+        "success": true,
+        "image": "1-7712587040bm01-sonata-couple-original-imagemnswghmhuat.webp",
+        "objects": []
+    },
+    {
+        "success": true,
+        "image": "1.jpg",
+        "objects": []
+    },
+    {
+        "success": true,
+        "image": "1209397.jpg",
+        "objects": [
+            {
+                "name": "book",
+                "quantity": 4,
+                "confidence_percentage": 98.0
+            }
+        ]
+    },
+    {
+        "success": true,
+        "image": "80b2ffe9d6f373d2cec371ce57c75a80.jpg",
+        "objects": [
+            {
+                "name": "bag",
+                "quantity": 5,
+                "confidence_percentage": 95.0
+            }
+        ]
+    },
+    {
+        "success": true,
+        "image": "Best-Android-camera-phones-2025.jpg",
+        "objects": []
+    },
+    {
+        "success": true,
+        "image": "blue-umbrella-with-water-drops-close-up-in-the-rain-with-beautiful-bokeh-light-photo.jpg",
+        "objects": []
+    },
+    {
+        "success": true,
+        "image": "OIP (1).jpg",
+        "objects": []
+    }
+]
